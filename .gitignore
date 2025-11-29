@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/KonsumeraAPI/.vs
+/KonsumeraAPI/KonsumeraAPI/bin/Debug/net9.0
+/KonsumeraAPI/KonsumeraAPI/obj
